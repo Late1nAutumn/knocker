@@ -5,7 +5,7 @@ import iconUrl from './ui/assets/icon.png';
 
 export default defineTool({
   id: TOOL_ID,
-  name: { en: 'Knocker', 'zh-CN': 'Knocker 定时提醒' },
+  name: { en: 'Knocker', 'zh-CN': '闹磕' },
   icon: { src: iconUrl },
   Root: lazy(() => import('./ui/App.js')),
   Notification: lazy(() => import('./ui/Popup.js')),

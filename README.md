@@ -1,4 +1,4 @@
-# Knocker
+# Knocker (闹磕)
 
 A [GhostInShell](https://github.com/Late1nAutumn/ghost-in-shell) tool: a recurring reminder that
 plays a sound you choose and waits until you confirm.
@@ -17,7 +17,7 @@ Rebuilt from the original WinForms tray app (history before `v0.1.0` of this rep
 - Start, stop and restart at any time. Stopping also ends a running reminder.
 - Own tray icon: tooltip with the time left, menu with Start/Stop, Restart, Open and, while
   reminding, Confirm and Snooze.
-- English and Simplified Chinese, following the shell language.
+- English and Simplified Chinese, following the shell language. The Chinese name is 闹磕.
 
 Supported audio formats: mp3, wav, ogg, oga, opus, flac, m4a, aac, webm (the shell's sound
 formats; `.wma` from the legacy app is not supported).

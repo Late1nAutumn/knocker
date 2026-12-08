@@ -85,7 +85,7 @@ const en = {
 export type Messages = typeof en;
 
 const zhCN: Messages = {
-  appName: 'Knocker',
+  appName: '闹磕',
   defaultMessage: '该休息一下了！',
   dial: {
     stopped: '未运行',
@@ -112,7 +112,7 @@ const zhCN: Messages = {
     restart: '重新开始计时',
     confirm: '确认',
     snooze: (m) => `稍后提醒（${m} 分钟）`,
-    open: '打开 Knocker',
+    open: '打开闹磕',
     close: '关闭',
   },
   settings: {
@@ -143,11 +143,11 @@ const zhCN: Messages = {
     audioFilter: '音频文件',
   },
   tray: {
-    counting: (left) => `Knocker - 距下次提醒 ${left}`,
-    snoozing: (left) => `Knocker - 稍后提醒，还有 ${left}`,
-    ringing: 'Knocker - 正在提醒',
-    stopped: 'Knocker - 已停止',
-    open: '打开 Knocker',
+    counting: (left) => `闹磕 - 距下次提醒 ${left}`,
+    snoozing: (left) => `闹磕 - 稍后提醒，还有 ${left}`,
+    ringing: '闹磕 - 正在提醒',
+    stopped: '闹磕 - 已停止',
+    open: '打开闹磕',
     start: '开始',
     stop: '停止',
     restart: '重新开始计时',

@@ -1,6 +1,6 @@
 {
   "name": "knocker",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "GhostInShell tool: a recurring reminder that plays your own sound and waits until you confirm.",
   "private": true,
   "license": "UNLICENSED",

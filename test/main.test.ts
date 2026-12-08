@@ -246,6 +246,6 @@ describe('audio', () => {
 describe('language', () => {
   it('rebuilds the tray in Chinese', () => {
     ctx.setLanguage('zh-CN');
-    expect(lastTray().tooltip).toBe('Knocker - 距下次提醒 1 小时');
+    expect(lastTray().tooltip).toBe('闹磕 - 距下次提醒 1 小时');
   });
 });

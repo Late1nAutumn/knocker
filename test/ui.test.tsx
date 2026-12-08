@@ -143,7 +143,7 @@ describe('popup', () => {
       />,
     );
     expect(screen.getByText('该休息一下了！')).toBeTruthy();
-    fireEvent.click(screen.getByRole('button', { name: '打开 Knocker' }));
+    fireEvent.click(screen.getByRole('button', { name: '打开闹磕' }));
     expect(opened).toBe(1);
   });
 });
